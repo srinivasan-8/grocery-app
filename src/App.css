@@ -1,0 +1,255 @@
+/* src/App.css */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  color: #1a202c;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  color: #2d6a4f;
+  font-weight: 700;
+}
+
+.tagline {
+  color: #6b7280;
+  margin-top: 4px;
+  font-size: 0.9rem;
+}
+
+.app-main {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 640px) {
+  .app-main {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---- Product List ---- */
+.product-list {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.product-list h2,
+.basket h2 {
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+  color: #1a202c;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  font-size: 0.8rem;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 6px 8px;
+}
+
+td {
+  padding: 10px 8px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 0.95rem;
+}
+
+.btn-add {
+  background: #2d6a4f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 16px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.btn-add:hover {
+  background: #1b4332;
+}
+
+/* ---- Basket ---- */
+.basket {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.empty-msg {
+  color: #9ca3af;
+  text-align: center;
+  padding: 32px 0;
+  font-size: 0.95rem;
+}
+
+.basket-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.basket-item {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.item-name {
+  font-weight: 600;
+}
+
+.item-unit-price {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.item-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-qty {
+  background: #e2e8f0;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+
+.btn-qty:hover {
+  background: #cbd5e1;
+}
+
+.item-qty {
+  font-weight: 700;
+  min-width: 20px;
+  text-align: center;
+}
+
+.item-subtotal {
+  margin-left: auto;
+  font-weight: 600;
+  color: #1a202c;
+}
+
+/* ---- Bill Summary ---- */
+.bill-summary {
+  border-top: 2px solid #e2e8f0;
+  padding-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+}
+
+.offers-section {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.offers-heading {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #166534;
+  margin-bottom: 4px;
+}
+
+.offer-row {
+  font-size: 0.88rem;
+  color: #374151;
+}
+
+.saving {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.total-savings-row {
+  border-top: 1px dashed #bbf7d0;
+  padding-top: 6px;
+  font-weight: 600;
+}
+
+.total-row {
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-top: 2px solid #1a202c;
+  padding-top: 10px;
+  margin-top: 4px;
+}
+
+.btn-clear {
+  margin-top: 16px;
+  width: 100%;
+  padding: 10px;
+  background: #fee2e2;
+  color: #b91c1c;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+.btn-clear:hover {
+  background: #fecaca;
+}
